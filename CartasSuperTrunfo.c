@@ -6,6 +6,9 @@
 
 int main() {
   // Área para definição das variáveis para armazenar as propriedades das cidades
+    printf("Olá Mundo,no Codespace");
+    printf("Olá Mundo,no Codespace!");
+
   int n, total;
 
   // Área para entrada de dados
